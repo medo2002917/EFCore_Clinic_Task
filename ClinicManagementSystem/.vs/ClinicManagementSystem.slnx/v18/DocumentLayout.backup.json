@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Migrations\\20260514133452_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ClinicManagementSystem\\Migrations\\20260514133452_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\prescription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\cliniccontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\cliniccontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|c:\\users\\tempadmin\\source\\repos\\clinicmanagementsystem\\clinicmanagementsystem\\cliniccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1726F2D4-5E91-1548-E71F-7A6D93105379}|ClinicManagementSystem\\ClinicManagementSystem.csproj|solutionrelative:clinicmanagementsystem\\cliniccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260514133452_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Migrations\\20260514133452_InitialCreate.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Migrations\\20260514133452_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Migrations\\20260514133452_InitialCreate.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Migrations\\20260514133452_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:34:52.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\appsettings.json",
+              "RelativeToolTip": "ClinicManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-14T13:33:15.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClinicContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\ClinicContextFactory.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\ClinicContextFactory.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\ClinicContextFactory.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\ClinicContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T13:27:29.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Doctor.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Doctor.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Doctor.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Doctor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:07:31.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Prescription.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Prescription.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Prescription.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Prescription.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Prescription.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:10:08.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Appointment.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Appointment.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Appointment.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Appointment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:09:41.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Patient.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Patient.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Patient.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:09:19.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\Program.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\Program.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:03:10.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ClinicContext.cs",
+              "DocumentMoniker": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\ClinicContext.cs",
+              "RelativeDocumentMoniker": "ClinicManagementSystem\\ClinicContext.cs",
+              "ToolTip": "C:\\Users\\TempAdmin\\source\\repos\\ClinicManagementSystem\\ClinicManagementSystem\\ClinicContext.cs",
+              "RelativeToolTip": "ClinicManagementSystem\\ClinicContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA8wBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T10:10:30.321Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
